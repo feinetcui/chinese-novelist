@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "Bash(mkdir -p E:/test/linda/xs/.claude/skills)",
+      "Bash(cp -r ~/.claude/skills/chinese-novelist E:/test/linda/xs/.claude/skills/)"
+    ]
+  }
+}
