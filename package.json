@@ -9,7 +9,6 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@cloudflare/next-on-pages": "^1.13.16",
     "dexie": "^4.4.2",
     "jszip": "^3.10.1",
     "next": "^15.5.18",
