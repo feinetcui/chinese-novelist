@@ -3,7 +3,25 @@
     "allow": [
       "WebFetch(domain:github.com)",
       "Bash(mkdir -p E:/test/linda/xs/.claude/skills)",
-      "Bash(cp -r ~/.claude/skills/chinese-novelist E:/test/linda/xs/.claude/skills/)"
+      "Bash(cp -r ~/.claude/skills/chinese-novelist E:/test/linda/xs/.claude/skills/)",
+      "Bash(npm install *)",
+      "Bash(node scripts/embed-guides.js)",
+      "Bash(node -e ' *)",
+      "Bash(npx tsc *)",
+      "Bash(npx next *)",
+      "Bash(npx opennextjs-cloudflare *)",
+      "Bash(npx wrangler *)",
+      "WebSearch",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" https://chinese-novelist.17228904.workers.dev/)",
+      "Bash(NEXT_TURBOPACK=0 npx next build)",
+      "WebFetch(domain:chinese-novelist.17228904.workers.dev)",
+      "Bash(grep -n \"return$\" src/app/create/page.tsx)",
+      "WebFetch(domain:opennext.js.org)",
+      "Bash(npx @cloudflare/next-on-pages)",
+      "Bash(npm run *)",
+      "Bash(gh auth *)",
+      "Bash(gh repo *)",
+      "Bash(git add *)"
     ]
   }
 }
